@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>عداد المناسبات — امتحانات 2026، رمضان، الأعياد</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1>عداد الأيام المهمة</h1>
+      <p class="subtitle">امتحانات الثانوية العامة 2026 · بداية رمضان · عيد الفطر · عيد الأضحى</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="events-list" class="cards">
+      <!-- بطاقات الأحداث تُنشأ ديناميكياً عبر script.js -->
+    </section>
+
+    <section class="controls">
+      <form id="add-event-form" autocomplete="off">
+        <div class="row">
+          <label for="title">إسم الحدث</label>
+          <input id="title" name="title" required placeholder="مثال: بداية امتحانات الثانوية العامة" />
+        </div>
+
+        <div class="row">
+          <label for="date">تاريخ (YYYY-MM-DD)</label>
+          <input id="date" name="date" placeholder="YYYY-MM-DD" />
+        </div>
+
+        <div class="row">
+          <label for="type">نوع التاريخ</label>
+          <select id="type" name="type">
+            <option value="gregorian">ميلادي (Gregorian)</option>
+            <option value="hijri">هجري</option>
+          </select>
+        </div>
+
+        <div class="row actions">
+          <button type="submit" class="btn primary">أضف/احفظ الحدث</button>
+          <button id="reset-defaults" type="button" class="btn">إعادة الإعدادات الافتراضية</button>
+        </div>
+
+        <p class="note">ملاحظة: التواريخ الهجرية قد تختلف حسب رؤية الهلال. إذا أردت دقة مطلقة أستطيع إضافة خيار لجلب تواريخ من API موثوق.</p>
+      </form>
+    </section>
+
+    <section class="tips">
+      <h2>نصائح سريعة</h2>
+      <ul>
+        <li>لإظهار التواريخ التي أرسلتِها كافئة اضغطي "إعادة الإعدادات الافتراضية" أو امحي التخزين المحلي.</li>
+        <li>الموقع ثابت (static) ويمكن نشره على GitHub Pages أو أي مضيف ثابت.</li>
+        <li>أمكانيات إضافية: استيراد CSV لجدول الامتحانات، إشعارات، تصدير ICS للتقويم.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>مبني بواسطة موقع عداد — جاهز للنشر</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+:root{
+  --bg1:#0f172a;
+  --bg2:#0b1220;
+  --card:#0e1b2b;
+  --accent:#22c1c3;
+  --muted:#9aa4b2;
+  --glass: rgba(255,255,255,0.04);
+  --radius:12px;
+  --font-sans: "Segoe UI", "Tajawal", Tahoma, sans-serif;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:var(--font-sans);
+  background:linear-gradient(160deg,var(--bg1),var(--bg2));
+  color:#e6eef6;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.4;
+  padding-bottom:40px;
+}
+
+.container{max-width:1100px;margin:0 auto;padding:24px;}
+
+.topbar{padding:28px 0 8px}
+.topbar h1{margin:0;font-size:1.8rem}
+.subtitle{color:var(--muted);margin-top:6px}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:18px;
+  margin-top:18px;
+}
+
+/* بطاقة الحدث */
+.card{
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), var(--glass));
+  border:1px solid rgba(255,255,255,0.04);
+  padding:16px;
+  border-radius:var(--radius);
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  min-height:180px;
+  position:relative;
+  overflow:hidden;
+}
+
+.card h3{margin:0 0 8px 0;font-size:1.1rem}
+.card .meta{color:var(--muted);font-size:0.95rem;margin-bottom:8px}
+
+.countdown{
+  display:flex;
+  gap:10px;
+  align-items:center;
+  justify-content:flex-start;
+  flex-wrap:wrap;
+}
+
+.segment{
+  background:rgba(0,0,0,0.25);
+  padding:10px 12px;
+  border-radius:10px;
+  min-width:70px;
+  text-align:center;
+}
+
+.segment .num{font-weight:700;font-size:1.2rem}
+.segment .label{font-size:0.78rem;color:var(--muted);margin-top:6px}
+
+/* أكشنز */
+.card .card-actions{
+  margin-top:12px;
+  display:flex;
+  gap:8px;
+  justify-content:flex-end;
+}
+
+.btn{
+  background:transparent;
+  color:var(--accent);
+  border:1px solid rgba(34,193,195,0.12);
+  padding:6px 10px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+}
+.btn.primary{
+  background:linear-gradient(90deg,var(--accent),#6be8e8);
+  color:#042a2a;
+  border:none;
+  box-shadow:0 6px 18px rgba(34,193,195,0.12);
+}
+
+/* نموذج الإضافة */
+.controls{margin-top:24px;background:rgba(255,255,255,0.02);padding:14px;border-radius:12px}
+.controls form .row{display:flex;flex-direction:column;margin-bottom:12px}
+.controls label{font-size:0.9rem;color:var(--muted);margin-bottom:6px}
+.controls input, .controls select{
+  padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);
+  background:transparent;color:inherit;
+}
+
+/* ملاحظات */
+.note{font-size:0.85rem;color:var(--muted);margin-top:6px}
+
+/* نصائح */
+.tips{margin-top:18px;color:var(--muted);font-size:0.95rem}
+.tips h2{color:#dff7f7}
+
+/* Footer */
+.footer{margin-top:28px;text-align:center;color:var(--muted)}
+
+/* استجابة */
+@media (max-width:600px){
+  .segment{min-width:62px;padding:8px}
+}

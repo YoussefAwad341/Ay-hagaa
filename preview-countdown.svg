@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="760" viewBox="0 0 1200 760" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="معاينة واجهة عداد المناسبات">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#22c1c3"/>
+      <stop offset="1" stop-color="#6be8e8"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="24" flood-color="#042a2a" flood-opacity="0.25"/>
+    </filter>
+    <style type="text/css"><![CDATA[
+      .title { font-family: "Tajawal", "Segoe UI", system-ui, sans-serif; font-size:28px; fill:#e6eef6; font-weight:700; }
+      .subtitle { font-family: "Tajawal", system-ui, sans-serif; font-size:14px; fill:#9aa4b2; }
+      .card-title { font-family: "Tajawal", system-ui, sans-serif; font-size:18px; fill:#e6eef6; font-weight:700; }
+      .meta { font-family: "Tajawal", system-ui, sans-serif; font-size:12px; fill:#b9c6d3; }
+      .seg-num { font-family: "Tajawal", system-ui, sans-serif; font-size:22px; fill:#e6eef6; font-weight:800; }
+      .seg-label { font-family: "Tajawal", system-ui, sans-serif; font-size:11px; fill:#9aa4b2; }
+      .btn { font-family: "Tajawal", system-ui, sans-serif; font-size:13px; fill:#042a2a; font-weight:700; }
+    ]]></style>
+  </defs>
+
+  <!-- الخلفية -->
+  <rect width="1200" height="760" fill="url(#bg)"/>
+
+  <!-- الحاوية -->
+  <g transform="translate(60,48)">
+    <!-- ترويسة -->
+    <g transform="translate(0,0)">
+      <text x="1080" y="20" class="title" text-anchor="end" direction="rtl">عداد الأيام المهمة</text>
+      <text x="1080" y="46" class="subtitle" text-anchor="end" direction="rtl">امتحانات الثانوية العامة 2026 · بداية رمضان · عيد الفطر</text>
+    </g>
+
+    <!-- بطاقات -->
+    <g transform="translate(0,84)">
+      <!-- بطاقة 1 -->
+      <g transform="translate(0,0)" filter="url(#cardShadow)">
+        <rect x="0" y="0" rx="14" ry="14" width="360" height="220" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.04)"/>
+        <text x="330" y="28" class="card-title" text-anchor="end" direction="rtl">بداية شهر رمضان</text>
+        <text x="330" y="50" class="meta" text-anchor="end" direction="rtl">تاريخ (ميلادي): 2026-02-19</text>
+
+        <!-- عداد (أرقام ثابتة للمعاينة) -->
+        <g transform="translate(12,76)">
+          <rect x="0" y="0" rx="10" ry="10" width="80" height="56" fill="rgba(0,0,0,0.28)"/>
+          <text x="40" y="34" class="seg-num" text-anchor="middle">49</text>
+          <text x="40" y="52" class="seg-label" text-anchor="middle">أيام</text>
+
+          <rect x="98" y="0" rx="10" ry="10" width="80" height="56" fill="rgba(0,0,0,0.28)"/>
+          <text x="138" y="34" class="seg-num" text-anchor="middle">1,176</text>
+          <text x="138" y="52" class="seg-label" text-anchor="middle">ساعات</text>
+
+          <rect x="196" y="0" rx="10" ry="10" width="80" height="56" fill="rgba(0,0,0,0.28)"/>
+          <text x="236" y="34" class="seg-num" text-anchor="middle">0</text>
+          <text x="236" y="52" class="seg-label" text-anchor="middle">دقائق</text>
+
+          <rect x="294" y="0" rx="10" ry="10" width="80" height="56" fill="rgba(0,0,0,0.28)"/>
+          <text x="334" y="34" class="seg-num" text-anchor="middle">0</text>
+          <text x="334" y="52" class="seg-label" text-anchor="middle">ثواني</text>
+        </g>
+
+        <!-- أزرار -->
+        <rect x="170" y="162" rx="8" ry="8" width="84" height="34" fill="url(#accent)"/>
+        <text x="212" y="185" class="btn" text-anchor="middle">تعديل</text>
+        <rect x="264" y="162" rx="8" ry="8" width="84" height="34" fill="transparent" stroke="rgba(34,193,195,0.12)"/>
+        <text x="306" y="185" fill="#22c1c3" font-family="Tajawal, system-ui, sans-serif" font-size="13" font-weight="700" text-anchor="middle">حذف</text>
+      </g>
+
+      <!-- بطاقة 2 -->
+      <g transform="translate(410,0)" filter="url(#cardShadow)">
+        <rect x="0" y="0" rx="14" ry="14" width="360" height="220" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.04)"/>
+        <text x="330" y="28" class="card-title" text-anchor="end" direction="rtl">عيد الفطر المبارك</text>
+        <text x="330" y="50" class="meta" text-anchor="end" direction="rtl">تاريخ (ميلادي): 2026-03-20</text>
+
+        <g transform="translate(12,76)">
+          <rect x="0" y="0" rx="10" ry="10" width="80" height="56" fill="rgba(0,0,0,0.28)"/>
+          <text x="40" y="34" class="seg-num" text-anchor="middle">78</text>
+          <text x="40" y="52" class="seg-label" text-anchor="middle">أيام</text>
+
+          <rect x="98" y="0" rx="10" ry="10" width="80" height="56" fill="rgba(0,0,0,0.28)"/>
+          <text x="138" y="34" class="seg-num" text-anchor="middle">1,872</text>
+          <text x="138" y="52" class="seg-label" text-anchor="middle">ساعات</text>
+
+          <rect x="196" y="0" rx="10" ry="10" width="80" height="56" fill="rgba(0,0,0,0.28)"/>
+          <text x="236" y="34" class="seg-num" text-anchor="middle">0</text>
+          <text x="236" y="52" class="seg-label" text-anchor="middle">دقائق</text>
+
+          <rect x="294" y="0" rx="10" ry="10" width="80" height="56" fill="rgba(0,0,0,0.28)"/>
+          <text x="334" y="34" class="seg-num" text-anchor="middle">0</text>
+          <text x="334" y="52" class="seg-label" text-anchor="middle">ثواني</text>
+        </g>
+
+        <rect x="170" y="162" rx="8" ry="8" width="84" height="34" fill="url(#accent)"/>
+        <text x="212" y="185" class="btn" text-anchor="middle">تعديل</text>
+        <rect x="264" y="162" rx="8" ry="8" width="84" height="34" fill="transparent" stroke="rgba(34,193,195,0.12)"/>
+        <text x="306" y="185" fill="#22c1c3" font-family="Tajawal, system-ui, sans-serif" font-size="13" font-weight="700" text-anchor="middle">حذف</text>
+      </g>
+
+      <!-- بطاقة 3 -->
+      <g transform="translate(820,0)" filter="url(#cardShadow)">
+        <rect x="0" y="0" rx="14" ry="14" width="360" height="220" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.04)"/>
+        <text x="330" y="28" class="card-title" text-anchor="end" direction="rtl">امتحانات الثانوية</text>
+        <text x="330" y="50" class="meta" text-anchor="end" direction="rtl">تاريخ (ميلادي): 2026-06-20</text>
+
+        <g transform="translate(12,76)">
+          <rect x="0" y="0" rx="10" ry="10" width="80" height="56" fill="rgba(0,0,0,0.28)"/>
+          <text x="40" y="34" class="seg-num" text-anchor="middle">170</text>
+          <text x="40" y="52" class="seg-label" text-anchor="middle">أيام</text>
+
+          <rect x="98" y="0" rx="10" ry="10" width="80" height="56" fill="rgba(0,0,0,0.28)"/>
+          <text x="138" y="34" class="seg-num" text-anchor="middle">4,080</text>
+          <text x="138" y="52" class="seg-label" text-anchor="middle">ساعات</text>
+
+          <rect x="196" y="0" rx="10" ry="10" width="80" height="56" fill="rgba(0,0,0,0.28)"/>
+          <text x="236" y="34" class="seg-num" text-anchor="middle">0</text>
+          <text x="236" y="52" class="seg-label" text-anchor="middle">دقائق</text>
+
+          <rect x="294" y="0" rx="10" ry="10" width="80" height="56" fill="rgba(0,0,0,0.28)"/>
+          <text x="334" y="34" class="seg-num" text-anchor="middle">0</text>
+          <text x="334" y="52" class="seg-label" text-anchor="middle">ثواني</text>
+        </g>
+
+        <rect x="170" y="162" rx="8" ry="8" width="84" height="34" fill="url(#accent)"/>
+        <text x="212" y="185" class="btn" text-anchor="middle">تعديل</text>
+        <rect x="264" y="162" rx="8" ry="8" width="84" height="34" fill="transparent" stroke="rgba(34,193,195,0.12)"/>
+        <text x="306" y="185" fill="#22c1c3" font-family="Tajawal, system-ui, sans-serif" font-size="13" font-weight="700" text-anchor="middle">حذف</text>
+      </g>
+    </g>
+
+    <!-- تذييل صغير -->
+    <text x="1080" y="360" class="subtitle" text-anchor="end" direction="rtl">ملاحظة: هذه معاينة ثابتة — العدّادات في النسخة الحية ستتحدّث كل ثانية</text>
+  </g>
+</svg>
